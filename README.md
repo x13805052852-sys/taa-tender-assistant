@@ -4,6 +4,10 @@
 
 [在线作品介绍](https://taa-tender-assistant.vercel.app/智能投标助手_功能介绍.html) · [独立试用工作台](https://taa-tender-assistant.vercel.app/index.html)
 
+[免 Key 在线体验](https://taa-tender-assistant.vercel.app/api-demo.html) · [下载本地 API 启动版](https://taa-tender-assistant.vercel.app/api-demo-local.zip)
+
+新版可从启动页直接免 Key 进入。线上不提供模型接口或接收密钥；需要实际运行模型分析、问答和应答生成时，下载启动包，解压后在 macOS/Linux 执行 `sh start.sh`，或在 Windows 双击 `启动.cmd`，然后在本地页面配置接口。
+
 ## 快速体验
 
 - **看演示**：打开作品介绍后向下滚动。七个模块逐段呈现，左侧说明作用，右侧自动演示。播完后可以点节点静态回看，不必重播。
@@ -35,6 +39,8 @@
 | --- | --- |
 | `智能投标助手_功能介绍.html` | 作品介绍、七步自动演示、节点回看与手动试用 |
 | `index.html` | 独立试用工作台 |
+| `api-demo.html` | 免 Key 在线工作台，不收集 API Key |
+| `api-demo-local.zip` | 可配置模型接口的本地启动包 |
 | `README.md` | 项目说明和体验指引 |
 
-站点部署在 Vercel。两个线上入口都无需 GitHub 登录。
+站点部署在 Vercel。线上体验入口无需 GitHub 登录。
